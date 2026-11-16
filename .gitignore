@@ -1,0 +1,21 @@
+# .NET
+bin/
+obj/
+
+# Node
+node_modules/
+dist/
+
+# Editors / OS
+.vs/
+.idea/
+.DS_Store
+*.user
+
+# Python / e2e tests
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+e2e/reports/*
+!e2e/reports/.gitkeep
